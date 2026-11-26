@@ -6,11 +6,13 @@
   "jp-event": {
     "last_no": 12906,
     "last_target_date": "2026-11-20",
+    "maint_notified": true,
     "maint_since": "2026-11-25T19:00+00:00"
   },
   "jp-update": {
     "last_no": 12907,
     "last_target_date": "2026-11-20",
+    "maint_notified": true,
     "maint_since": "2026-11-25T19:00+00:00"
   }
 }
