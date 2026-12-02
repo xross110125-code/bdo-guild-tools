@@ -1,5 +1,6 @@
 {
   "globallab": {
+    "fail_since": "2026-12-02T08:16+00:00",
     "last_no": 34799,
     "last_target_date": "2026-11-27"
   },
@@ -10,6 +11,7 @@
     "maint_since": "2026-11-25T19:00+00:00"
   },
   "jp-update": {
+    "fail_since": "2026-12-02T08:16+00:00",
     "last_no": 12907,
     "last_target_date": "2026-11-20",
     "maint_notified": true,
