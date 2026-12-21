@@ -1,5 +1,6 @@
 {
   "globallab": {
+    "fail_since": "2026-12-21T22:01+00:00",
     "last_no": 34985,
     "last_target_date": "2026-12-18"
   },
